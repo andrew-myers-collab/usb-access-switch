@@ -1,0 +1,7 @@
+{
+  "button_diameter_mm": 60,
+  "wall_mm": 3,
+  "board_length_mm": 52,
+  "board_width_mm": 23,
+  "cable_hole_mm": 7
+}

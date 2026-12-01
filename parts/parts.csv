@@ -1,0 +1,10 @@
+part_id,name,spec,qty,unit,safety_note
+P-001,Microcontroller board,Native USB device support; runs CircuitPython; 3.3 V logic; USB 5 V power only,1,each,Use only the USB port for power
+P-002,USB data cable,Data-capable cable that fits the board and the computer,1,each,Do not use a cable that has damaged insulation
+P-003,Large push button,Arcade-style; 60 mm body; normally-open contact; rated for low voltage,1,each,Use the normally-open contacts only
+P-004,Switch jack,3.5 mm mono panel jack; normally open when no plug is in use; optional,1,each,Connect to the signal pin and ground only
+P-005,Hookup wire,22 AWG stranded; two colors,1,m,Strip wire ends no more than 5 mm
+P-006,Heat-shrink tube,3 mm diameter; shrinks to 1.5 mm,10,cm,Use a heat gun or lighter at a safe distance; do not touch the hot tube
+P-007,Screw and standoff set,M3 screws and 6 mm standoffs,1,set,Keep small parts away from small children
+P-008,Printed enclosure,Printed from the OpenSCAD file; PETG or PLA,1,each,Remove sharp edges before use
+P-009,Strain relief,Cable tie or cable grommet for the cable hole,1,each,Pull on the cable to check the strain relief
