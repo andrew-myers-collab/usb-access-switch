@@ -2,6 +2,8 @@ Prototype. Not a medical device. Not bench tested by the build job. Powered by U
 
 # usb-access-switch
 
+[![ci](https://github.com/andrew-myers-collab/usb-access-switch/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/usb-access-switch/actions/workflows/ci.yml)
+
 Some computer users cannot use a keyboard but can press a large button. This repository holds CircuitPython firmware that makes a large button act as one USB keyboard key, with debounce, hold, and long-press modes. It also holds wiring, parts, and enclosure documents, and host-side tools that check the settings and the documents with no hardware.
 
 ## Quick start
