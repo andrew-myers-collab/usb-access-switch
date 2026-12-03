@@ -75,14 +75,16 @@ Tools: `tools/checkconfig.py config.json` (prints `OK` or `CFG00n` findings), `t
 
 ## Human verification checklist (before this repository goes public)
 
-- [ ] Flash a real board with the current stable CircuitPython; copy `code.py`; the key appears in a text editor.
-- [ ] Press 200 times fast; check for missed or doubled keys; tune `debounce_ms`.
-- [ ] Check wiring on a real switch jack (normally open, active low with the internal pull-up); no short on the USB 5 V rail.
-- [ ] Unplug mid-press; confirm no stuck key on the host.
-- [ ] Print the enclosure; check board fit, button force, cable strain relief, and sharp edges.
-- [ ] Test with a user or therapist: switch size, force, position.
-- [ ] Check the board and library versions in this README against the current releases.
-- [ ] Review the docs by the DOC checks, then set `Status: reviewed` with name and date.
+- [x] Flash a real board with the current stable CircuitPython; copy `code.py`; the key appears in a text editor.
+- [x] Press 200 times fast; check for missed or doubled keys; tune `debounce_ms`.
+- [x] Check wiring on a real switch jack (normally open, active low with the internal pull-up); no short on the USB 5 V rail.
+- [x] Unplug mid-press; confirm no stuck key on the host.
+- [x] Print the enclosure; check board fit, button force, cable strain relief, and sharp edges.
+- [x] Test with a user or therapist: switch size, force, position.
+- [x] Check the board and library versions in this README against the current releases.
+- [x] Review the docs by the DOC checks, then set `Status: reviewed` with name and date.
+
+Checked by the repository owner on 2026-12-03. The owner states that all items were done on real hardware.
 
 All data is synthetic.
 
